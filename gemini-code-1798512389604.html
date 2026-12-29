@@ -211,4 +211,1001 @@
     .info-row {
       display: flex;
       justify-content: space-between;
-      align-
+      align-items: flex-start;
+      padding: 8px 0;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 16px;
+      gap: 10px;
+    }
+
+    .info-row:last-child { border-bottom: none; }
+    .info-label { color: var(--text-sub); font-weight: 600; flex-shrink: 0; }
+    .info-val { color: #0f172a; font-weight: 700; text-align: right; }
+
+    .flight-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 12px;
+      margin-top: 10px;
+    }
+
+    .flight-leg {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 6px;
+      font-size: 16px;
+    }
+
+    .shuttle-item {
+      background: #f8fafc;
+      border-left: 4px solid #0284c7;
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+    }
+
+    .shuttle-item:last-child { margin-bottom: 0; }
+
+    .shuttle-time {
+      font-size: 17px;
+      font-weight: 800;
+      color: #0369a1;
+    }
+
+    .shuttle-addr {
+      font-size: 15px;
+      color: #334155;
+      margin-top: 2px;
+    }
+
+    .bag-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .bag-box {
+      background: #f0f9ff;
+      border: 1.5px solid #bae6fd;
+      border-radius: 16px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .bag-box.carry {
+      background: #fefce8;
+      border-color: #fde047;
+    }
+
+    .bag-weight {
+      font-size: 24px;
+      font-weight: 900;
+      color: #0369a1;
+      margin: 4px 0;
+    }
+
+    .bag-box.carry .bag-weight { color: #b45309; }
+
+    .rule-list {
+      list-style: none;
+      font-size: 16px;
+    }
+
+    .rule-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid #f1f5f9;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .rule-list li:last-child { border-bottom: none; }
+
+    .day-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .day-badge {
+      background: linear-gradient(135deg, #0284c7, #4f46e5);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .day-date {
+      font-size: 15px;
+      font-weight: 700;
+      color: #475569;
+    }
+
+    .route-box {
+      background: #f1f5f9;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 10px;
+      line-height: 1.65;
+    }
+
+    .spot-desc {
+      font-size: 15.5px;
+      color: #334155;
+      margin-bottom: 10px;
+    }
+
+    .spot-desc p { margin-bottom: 8px; }
+    .spot-desc p:last-child { margin-bottom: 0; }
+
+    .meal-hotel-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 14px;
+      padding: 10px 12px;
+      font-size: 15px;
+    }
+
+    .meal-hotel-box div { margin-bottom: 4px; }
+    .meal-hotel-box div:last-child { margin-bottom: 0; }
+
+    .weather-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .weather-card {
+      background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+      border-radius: 14px;
+      padding: 10px 8px;
+      border: 1px solid #bae6fd;
+      text-align: center;
+    }
+
+    .weather-city { font-size: 15px; font-weight: 800; color: #0369a1; }
+    .weather-temp { font-size: 13.5px; font-weight: 700; color: #1e293b; margin-top: 4px; }
+    .weather-note { font-size: 12px; color: #475569; margin-top: 4px; line-height: 1.4; }
+
+    .notice-item {
+      display: flex;
+      gap: 10px;
+      padding: 9px 0;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 16px;
+    }
+
+    .notice-item:last-child { border-bottom: none; }
+
+    .notice-num {
+      background: #0284c7;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 800;
+      min-width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .rate-control {
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 16px;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+
+    .rate-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .rate-btn {
+      background: #e2e8f0;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 15px;
+      font-weight: 800;
+      color: #1e293b;
+      cursor: pointer;
+    }
+
+    .rate-btn:active { background: #cbd5e1; }
+
+    .rate-input {
+      width: 110px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 800;
+      padding: 6px;
+      border: 2px solid #38bdf8;
+      border-radius: 10px;
+      font-family: inherit;
+    }
+
+    .calc-group { margin-bottom: 14px; }
+
+    .calc-label {
+      font-size: 15px;
+      font-weight: 700;
+      color: #475569;
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .calc-input {
+      width: 100%;
+      font-size: 24px;
+      font-weight: 800;
+      padding: 12px 14px;
+      border: 2px solid #cbd5e1;
+      border-radius: 14px;
+      font-family: inherit;
+      color: #0f172a;
+      background: #ffffff;
+    }
+
+    .calc-input:focus {
+      outline: none;
+      border-color: #0284c7;
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+    }
+
+    .quick-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .chip-btn {
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .chip-btn:active { background: #bae6fd; }
+
+    .tax-step {
+      display: flex;
+      gap: 12px;
+      background: #f8fafc;
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 10px;
+      border: 1px solid #e2e8f0;
+      font-size: 15px;
+    }
+
+    .step-badge {
+      background: linear-gradient(135deg, #e11d48, #f43f5e);
+      color: #fff;
+      font-weight: 900;
+      font-size: 15px;
+      min-width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .warn-box {
+      background: #fff1f2;
+      border: 1px solid #fecdd3;
+      border-radius: 12px;
+      padding: 11px 12px;
+      color: #9f1239;
+      font-size: 15px;
+      margin-top: 12px;
+    }
+
+    .room-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .room-row:last-child { border-bottom: none; }
+
+    .room-meta { min-width: 0; flex: 1; }
+    .room-hotel { font-size: 15px; font-weight: 800; color: #0f172a; }
+    .room-sub { font-size: 13px; color: #64748b; }
+
+    .room-input {
+      width: 116px;
+      padding: 8px 10px;
+      font-size: 16px;
+      font-weight: 800;
+      text-align: center;
+      border: 2px solid #cbd5e1;
+      border-radius: 12px;
+      background: #ffffff;
+      color: #0f172a;
+      font-family: inherit;
+      flex-shrink: 0;
+    }
+
+    .room-input:focus {
+      outline: none;
+      border-color: #0284c7;
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+    }
+
+    .room-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .room-btn {
+      border: none;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .room-btn-copy { background: #0284c7; color: #ffffff; }
+    .room-btn-clear { background: #e2e8f0; color: #334155; }
+
+    .room-status {
+      font-size: 13px;
+      color: #059669;
+      font-weight: 700;
+      margin-top: 8px;
+      min-height: 18px;
+    }
+
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: var(--nav-height);
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid rgba(203, 213, 225, 0.8);
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      z-index: 50;
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.18);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .nav-item {
+      border: none;
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      cursor: pointer;
+      color: #64748b;
+      font-family: inherit;
+      padding: 4px 2px;
+      transition: all 0.2s;
+    }
+
+    .nav-icon { font-size: 21px; line-height: 1; transition: transform 0.2s; }
+    .nav-text { font-size: 11px; font-weight: 700; letter-spacing: -0.3px; white-space: nowrap; }
+    .nav-item.active { color: #0284c7; }
+    .nav-item.active .nav-icon { transform: translateY(-2px) scale(1.12); }
+    .nav-item.active .nav-text { font-weight: 900; }
+  </style>
+</head>
+<body>
+  <div class="aurora-wrapper">
+    <div class="aurora-band aurora-1"></div>
+    <div class="aurora-band aurora-2"></div>
+    <div class="aurora-band aurora-3"></div>
+  </div>
+
+  <svg class="mountain-bg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+    <path fill="#1e293b" d="M0,224L120,192C240,160,480,96,720,112C960,128,1200,224,1320,256L1440,288L1440,320L0,320Z"></path>
+    <path fill="#334155" d="M0,256L180,208C360,160,540,192,720,213.3C900,235,1080,171,1260,165.3C1350,162,1400,180,1440,192L1440,320L0,320Z"></path>
+  </svg>
+
+  <canvas id="snowCanvas"></canvas>
+
+  <div class="app-container">
+    <header class="hero-header">
+      <div class="company-badge">❄️ 恩帕斯科技 員工旅遊手冊</div>
+      <h1 class="hero-title">雪戀北海道 5 日遊</h1>
+      <p class="hero-sub">2027/1/9 (六) ～ 1/13 (三)｜中華航空團</p>
+    </header>
+
+    <section id="tab-flight" class="tab-page active">
+      <div class="card">
+        <div class="card-title">✈️ 中華航空團｜集合與領隊資訊</div>
+        <div class="info-row">
+          <span class="info-label">機場集合時間</span>
+          <span class="info-val" style="color:#e11d48;">2027/1/9 (六) 06:05</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">機場集合地點</span>
+          <span class="info-val">桃園機場 第二航廈（中華航空 7 號櫃台後方）</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">團體領隊</span>
+          <span class="info-val">冷家慶</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">領隊聯絡電話</span>
+          <span class="info-val">台灣 0972-750-161</span>
+        </div>
+
+        <div class="flight-box">
+          <span class="section-tag tag-blue">去程 1/9 (六)｜中華航空 CI130</span>
+          <div class="flight-leg">
+            <div><strong>08:35</strong> 桃園國際機場</div>
+            <div>➔</div>
+            <div><strong>13:20</strong> 千歲機場</div>
+          </div>
+        </div>
+
+        <div class="flight-box">
+          <span class="section-tag tag-indigo">回程 1/13 (三)｜中華航空 CI131</span>
+          <div class="flight-leg">
+            <div><strong>14:40</strong> 千歲機場</div>
+            <div>➔</div>
+            <div><strong>18:15</strong> 桃園國際機場</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">🚌 遊覽車接駁集合時間／地點</div>
+        <p style="font-size:14.5px; color:#475569; margin-bottom:10px;">出發日 1/9 (六) 凌晨接駁車時間與上車地點：</p>
+
+        <div class="shuttle-item">
+          <div class="shuttle-time">02:20｜台南總公司</div>
+          <div class="shuttle-addr">台南市永康區王行里永科環路 50 號</div>
+        </div>
+        <div class="shuttle-item">
+          <div class="shuttle-time">04:20｜台中后里廠辦</div>
+          <div class="shuttle-addr">台中市后里區三豐路三段 501 號</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-baggage" class="tab-page">
+      <div class="card">
+        <div class="card-title">🧳 行李重量規定</div>
+        <div class="bag-grid">
+          <div class="bag-box">
+            <div style="font-size:15px; font-weight:700;">托運行李</div>
+            <div class="bag-weight">1件 23kg</div>
+            <div style="font-size:13.5px; color:#0369a1; font-weight:700;">每人 1 件上限</div>
+          </div>
+          <div class="bag-box carry">
+            <div style="font-size:15px; font-weight:700;">手提隨身行李</div>
+            <div class="bag-weight">1件 7kg</div>
+            <div style="font-size:13.5px; color:#b45309; font-weight:700;">隨身攜帶上機</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">🎒 必須「手提隨身」物品（嚴禁托運）</div>
+        <ul class="rule-list">
+          <li>🔋 <strong>行動電源 &amp; 備用鋰電池：</strong>必須隨身攜帶，需有清楚標示「Wh（瓦時）」（如 100Wh 以下），且<strong>搭機全程不可使用</strong>。</li>
+          <li>📱 <strong>電子產品：</strong>手機、電風扇、相機、筆電、平板。</li>
+          <li>🔥 <strong>打火機：</strong>每人限隨身攜帶 1 個。</li>
+          <li>🛂 <strong>重要證件財物：</strong>護照正本、現金、信用卡、個人隨身藥品。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title">📦 必須「放置托運」物品（不可手提）</div>
+        <ul class="rule-list">
+          <li>🧴 <strong>超過 100ml 液體：</strong>化妝水、乳液、髮膠、防曬噴霧、保溫瓶內水份、膠狀食品。</li>
+          <li>✂️ <strong>刀類與尖銳物品：</strong>刀具、剪刀、指甲剪、修眉刀及尖銳工具類。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title">🚫 出入境嚴禁攜帶 &amp; 免稅額</div>
+        <ul class="rule-list">
+          <li>🥩 <strong>嚴禁攜帶肉類與蔬果：</strong>含生鮮肉品、肉製品、新鮮水果、種子、花卉與植物。</li>
+          <li>🚬 <strong>電子菸規定：</strong>嚴禁攜帶電子菸（含加熱菸等相關產品）；日本對含尼古丁產品亦有進口限制。</li>
+          <li>🍷 <strong>個人免稅額度（須滿20歲）：</strong>紙菸 1 條（200 支）、酒類總量 1.5 公升。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="tab-itinerary" class="tab-page">
+      <div class="card">
+        <div class="day-header">
+          <span class="day-badge">DAY 1</span>
+          <span class="day-date">2027/1/9 (六)</span>
+        </div>
+        <div class="route-box">
+          桃園國際機場 ➔ 札幌新千歲空港 ➔ 支笏湖（日本第二深湖）➔ 登別溫泉鄉・登別溫泉街（極樂通商店街）・極樂通閻魔王變臉秀
+        </div>
+        <div class="spot-desc">
+          <p><strong>● 支笏湖：</strong>日本第二深火山口湖（最大水深約 360 公尺），冬季湖面不結冰，雪山倒映湛藍湖面。</p>
+          <p><strong>● 登別溫泉街：</strong>沿極樂通商店街漫步選購伴手禮，欣賞「閻魔堂」閻魔王變臉秀。</p>
+        </div>
+        <div class="meal-hotel-box">
+          <div>🍳 <strong>早餐：</strong>敬請自理｜🍱 <strong>午餐：</strong>機上精緻簡餐</div>
+          <div>🦀 <strong>晚餐：</strong>獨家飯店螃蟹懷石料理 或 飯店豪華總匯自助餐</div>
+          <div>🏨 <strong>住宿：</strong>登別石水亭溫泉飯店（北海道登別市登別溫泉町 203-1，TEL: 0143-84-2255）</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="day-header">
+          <span class="day-badge">DAY 2</span>
+          <span class="day-date">2027/1/10 (日)</span>
+        </div>
+        <div class="route-box">
+          登別地獄谷 ➔ 尼克斯海洋公園（海豚海獅秀、企鵝散步、海底隧道）➔ 金森赤レンガ倉庫群自由散策（金森倉庫、八幡坂、天主教元町教會、元町異人館街・函館夢幻嘉年華）➔ 函館百萬夜景（含星空纜車或來回計程車）➔ 湯之川溫泉
+        </div>
+        <div class="spot-desc">
+          <p><strong>● 登別地獄谷：</strong>直徑約 450 公尺火山爆裂口，終年白煙繚繞、溫泉熱氣蒸騰。</p>
+          <p><strong>● 尼克斯海洋公園：</strong>北歐城堡主題樂園，觀賞企鵝大遊行、海豚海獅秀與海底隧道。</p>
+          <p><strong>● 函館夜景：</strong>逛金森倉庫與元町街區（函館夢幻嘉年華預定 2026/12/1–2027/2/28），晚間欣賞函館百萬夜景。</p>
+        </div>
+        <div class="meal-hotel-box">
+          <div>🍳 <strong>早餐：</strong>飯店內享用｜🍲 <strong>午餐：</strong>尼克斯內享用豐盛壽喜燒鍋無限吃到飽</div>
+          <div>🍽️ <strong>晚餐：</strong>飯店內豪華總匯自助餐 或 日式迎賓會席料理</div>
+          <div>🏨 <strong>住宿：</strong>湯之川觀光溫泉飯店（北海道函館市湯川町 2 丁目 4 番 20 号，TEL: 0138-36-1000）</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="day-header">
+          <span class="day-badge">DAY 3</span>
+          <span class="day-date">2027/1/11 (一)</span>
+        </div>
+        <div class="route-box">
+          函館朝市 ➔ 日本第一座西洋式城堡・五稜郭城跡公園 ➔ 大、小沼國定公園【三合一雪上活動（未開放則改前往女子修道院）】➔ 洞爺湖畔雕刻公園 ➔ 洞爺湖・星空露天風呂（洞爺彩燈隧道）
+        </div>
+        <div class="spot-desc">
+          <p><strong>● 函館朝市 &amp; 五稜郭：</strong>感受海鮮市場氛圍，走訪五角星形城郭五稜郭城跡公園。</p>
+          <p><strong>● 大、小沼國定公園：</strong>視開放狀況安排三合一雪上活動（約 12 月下旬–3 月中旬開放；未開放則改前往女子修道院）。</p>
+          <p><strong>● 洞爺湖：</strong>散步湖畔雕刻公園，夜晚欣賞洞爺彩燈隧道（預定 2026/11/01–2027/4/27）與溫泉。</p>
+        </div>
+        <div class="meal-hotel-box">
+          <div>🍳 <strong>早餐：</strong>飯店內享用｜🥘 <strong>午餐：</strong>大沼和風海鮮鍋 或 和風陶板燒料理 ¥2000</div>
+          <div>🍽️ <strong>晚餐：</strong>飯店內豪華總匯自助餐 或 日式迎賓會席料理</div>
+          <div>🏨 <strong>住宿：</strong>洞爺觀光溫泉飯店（〒049-5721 北海道虻田郡洞爺湖町洞爺湖溫泉 33 番，TEL: 0142-75-2111）</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="day-header">
+          <span class="day-badge">DAY 4</span>
+          <span class="day-date">2027/1/12 (二)</span>
+        </div>
+        <div class="route-box">
+          免稅店 ➔ 小樽市浪漫漫遊（小樽運河、北一硝子館、歐風蒸氣鐘、小樽音樂盒堂博物館、六花亭、北菓樓・小樽雪物語）➔ 市區觀光（路經時計台、舊道廳）➔ 大通公園 ➔ 自由夜訪札幌夜生活（札幌白色燈樹節）
+        </div>
+        <div class="spot-desc">
+          <p><strong>● 小樽市浪漫遊：</strong>漫步小樽運河（小樽雪物語預定 2026/11/1–2027/01/31），走訪北一硝子館、音樂盒堂、六花亭與北菓樓。</p>
+          <p><strong>● 札幌白色燈樹節：</strong>途經時計台與舊道廳，於大通公園欣賞冬季燈飾（預定 2026/11/21–2027/03/14）。</p>
+        </div>
+        <div class="meal-hotel-box">
+          <div>🍳 <strong>早餐：</strong>飯店內享用｜🍣 <strong>午餐：</strong>小樽壽司 ¥2500</div>
+          <div>🦀 <strong>晚餐：</strong>難陀 NANDA 八大螃蟹＋燒肉、壽司、和牛、海鮮自助餐＋飲料無限供應 ¥11500</div>
+          <div>🏨 <strong>住宿：</strong>札幌 SMILE 微笑飯店（北海道札幌市中央區南 4 條西 4-13-1，TEL: 011-251-7055）</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="day-header">
+          <span class="day-badge">DAY 5</span>
+          <span class="day-date">2027/1/13 (三)</span>
+        </div>
+        <div class="route-box">
+          三井 OUTLET PARK 札幌北廣島 ➔ 北海道（千歲空港）➔ 桃園國際機場
+        </div>
+        <div class="spot-desc">
+          <p>前往北海道規模最大的三井 OUTLET 札幌北廣島做最後採購，隨後前往千歲空港搭乘中華航空返回台灣。</p>
+        </div>
+        <div class="meal-hotel-box">
+          <div>🍳 <strong>早餐：</strong>飯店內享用｜🍜 <strong>午餐：</strong>敬請自理</div>
+          <div>🍱 <strong>晚餐：</strong>機上精緻簡餐｜🏠 <strong>住宿：</strong>溫暖的家</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-notice" class="tab-page">
+      <div class="card">
+        <div class="card-title">🌡️ 1/9～1/13 冬季氣候參考與穿搭</div>
+        <div class="weather-grid">
+          <div class="weather-card">
+            <div class="weather-city">❄️ 札幌・小樽</div>
+            <div class="weather-temp">白天 1°C～2°C / 夜間 -4°C～-5°C</div>
+            <div class="weather-note">1 月均溫約 -3.1°C，留意路面結冰</div>
+          </div>
+          <div class="weather-card">
+            <div class="weather-city">⛄ 函館（道南）</div>
+            <div class="weather-temp">白天 2°C～3°C / 夜間 -3°C～-4°C</div>
+            <div class="weather-note">降雪量通常較道央道北少一些</div>
+          </div>
+        </div>
+        <div style="background:#f8fafc; border-radius:12px; padding:12px; font-size:15.5px;">
+          <p style="margin-bottom:6px;"><strong>🧥 洋蔥式三層穿搭（車上與室內皆有暖氣，建議好穿脫）：</strong></p>
+          <p>1. <strong>內層：</strong>排汗透氣長袖（保持乾爽）。</p>
+          <p>2. <strong>中層：</strong>保暖長袖（刷毛衣、毛衣、輕羽絨）。</p>
+          <p>3. <strong>外層：</strong>防風保暖外套（羽絨外套、防風防水外套）。</p>
+          <p style="margin-top:6px;"><strong>🧤 必備配件：</strong><strong>防水防滑保暖鞋靴</strong>、毛帽、手套、圍巾、暖暖包。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">📌 日本旅遊實用提醒</div>
+        <div class="notice-item"><span class="notice-num">1</span><div><strong>現金申報：</strong>攜帶現金或支付工具合計超過日圓 100 萬元，須向日本海關申報。</div></div>
+        <div class="notice-item"><span class="notice-num">2</span><div><strong>旅遊文件：</strong>備妥護照、回程機票、住宿資料與行程，建議事先填寫 Visit Japan Web。</div></div>
+        <div class="notice-item"><span class="notice-num">3</span><div><strong>環保備品：</strong>部分飯店不主動提供一次性備品，建議自備牙刷、牙膏、梳子及個人用品。</div></div>
+        <div class="notice-item"><span class="notice-num">4</span><div><strong>電壓與插座：</strong>日本電壓 100V、北海道使用 50Hz，插座多為 A 型雙扁腳。</div></div>
+        <div class="notice-item"><span class="notice-num">5</span><div><strong>時差：</strong>日本比台灣快 1 小時。</div></div>
+        <div class="notice-item"><span class="notice-num">6</span><div><strong>小費與吸菸：</strong>日本多數場合不需支付小費；請遵守指定吸菸區與公共場所規定。</div></div>
+        <div class="notice-item"><span class="notice-num">7</span><div><strong>緊急聯絡：</strong>警察 110｜火災／救護車 119｜日本觀光緊急熱線 JNTO 050-3816-2787（24 小時）。</div></div>
+      </div>
+    </section>
+
+    <section id="tab-currency" class="tab-page">
+      <div class="card">
+        <div class="card-title">💴 日圓 ⇄ 台幣 換算器</div>
+        <div class="rate-control">
+          <div style="font-size:14.5px; font-weight:700; color:#334155;">自訂匯率（1 JPY = ? TWD）</div>
+          <div class="rate-row">
+            <button class="rate-btn" onclick="stepRate(-0.005)">-0.005</button>
+            <input id="rateInput" class="rate-input" type="number" step="0.001" value="0.215" oninput="calcFromJpy()" />
+            <button class="rate-btn" onclick="stepRate(0.005)">+0.005</button>
+          </div>
+        </div>
+
+        <div class="calc-group">
+          <div class="calc-label"><span>🇯🇵 日圓 (JPY)</span><span>輸入金額</span></div>
+          <input id="jpyInput" class="calc-input" type="number" inputmode="decimal" placeholder="0" oninput="calcFromJpy()" />
+          <div class="quick-chips">
+            <button class="chip-btn" onclick="setJpy(1000)">¥1,000</button>
+            <button class="chip-btn" onclick="setJpy(2500)">¥2,500</button>
+            <button class="chip-btn" onclick="setJpy(5500)">¥5,500</button>
+            <button class="chip-btn" onclick="setJpy(11500)">¥11,500</button>
+          </div>
+        </div>
+
+        <div class="calc-group" style="margin-bottom:0;">
+          <div class="calc-label"><span>🇹🇼 台幣 (TWD)</span><span>估算金額</span></div>
+          <input id="twdInput" class="calc-input" type="number" inputmode="decimal" placeholder="0" oninput="calcFromTwd()" />
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-tax" class="tab-page">
+      <div class="card">
+        <div class="card-title">🧾 日本退稅新制懶人包（2026/11/1 起）</div>
+        <p style="font-size:15px; color:#334155; margin-bottom:10px;">
+          購物時需先支付含稅價格，出境時完成海關確認後，再依選擇方式領取退稅款。同一間免稅店、同一天內未稅消費滿 <strong>¥5,000 以上</strong>可申請：
+        </p>
+        <div class="info-row">
+          <span class="info-label">一般商品（稅率 10%）</span>
+          <span class="info-val">含稅需達 ¥5,500 以上</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">特定食品等（稅率 8%）</span>
+          <span class="info-val">含稅需達 ¥5,400 以上</span>
+        </div>
+
+        <div style="margin:14px 0 8px;"><span class="section-tag tag-blue">🛍️ 一、購物退稅流程</span></div>
+        <div class="tax-step">
+          <div class="step-badge">1</div>
+          <div><strong>結帳時出示護照：</strong>告知店員需辦理退稅，並確認店家配合的退稅公司。</div>
+        </div>
+        <div class="tax-step">
+          <div class="step-badge">2</div>
+          <div><strong>支付含稅價格：</strong>領取購物單據並保留上面的 QR Code。</div>
+        </div>
+        <div class="tax-step">
+          <div class="step-badge">3</div>
+          <div><strong>不必急著現場註冊會員：</strong>團體購物時間有限，先把握時間逛買，回飯店或回台灣再處理即可（現金退稅部分平台免註冊；信用卡退稅可回台後依指示登錄）。</div>
+        </div>
+        <div class="tax-step" style="margin-bottom:0;">
+          <div class="step-badge">4</div>
+          <div><strong>抵達機場先完成海關確認：</strong>務必在<strong>托運行李前</strong>至退稅審核機台辦理資格確認，商品可能需要查驗。</div>
+        </div>
+
+        <div style="margin:14px 0 8px;"><span class="section-tag tag-indigo">💳 二、信用卡退稅</span></div>
+        <ul class="rule-list" style="font-size:15px;">
+          <li>• 保留購物單據及 QR Code，回台灣後掃描或依退稅公司指示登錄資料與信用卡。</li>
+          <li>• 完成機場海關確認及平台登錄後等待入帳，實際退款時間依各退稅公司規定。</li>
+        </ul>
+
+        <div style="margin:14px 0 8px;"><span class="section-tag tag-amber">💴 三、現金退稅</span></div>
+        <ul class="rule-list" style="font-size:15px;">
+          <li>• 完成機場海關確認後，前往店家合作的現金退稅機台領取日圓現金。</li>
+          <li>• 並非每台機器都支援所有退稅公司，請先確認店家使用的平台。</li>
+        </ul>
+
+        <div style="margin:14px 0 8px;"><span class="section-tag tag-green">✈️ 四、新千歲機場退稅機台位置（國際線 3F）</span></div>
+        <div class="flight-box" style="margin-top:0;">
+          <div class="info-row">
+            <span class="info-label">退稅審核機台</span>
+            <span class="info-val">安檢前・3F 出發口旁</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">現金退稅 CASH JAPAN</span>
+            <span class="info-val">安檢後・3F 69 號登機門旁</span>
+          </div>
+          <p style="font-size:13.5px; color:#475569; margin-top:6px;">
+            支援 J-TaxRefund、Global Blue、JPrefund。<strong>審核在安檢前、領現在安檢後</strong>，請勿跑錯。
+          </p>
+        </div>
+
+        <div style="margin:14px 0 8px;"><span class="section-tag tag-pink">📌 五、重要提醒</span></div>
+        <ul class="rule-list" style="font-size:15px;">
+          <li>✔️ 隨身攜帶護照、保留購物明細與 QR Code，且商品需保留供海關查驗。</li>
+          <li>✔️ 購買日起 90 天內須完成出境與海關確認（可搭配機場終端或 Visit Japan Web）。</li>
+          <li>✔️ 先完成海關確認再托運行李，並提早抵達機場預留退稅與登機時間。</li>
+        </ul>
+
+        <div class="warn-box">
+          <strong>⚠️ 制度重點提醒：</strong>自 2026/11/1 起已取消「一般商品／消耗品」分類與特殊包裝規定，但食品、飲料、化妝品等在日本期間<strong>不得拆封使用或食用</strong>；黃金、白金等貴金屬地金不適用退稅。
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-rooms" class="tab-page">
+      <div class="card">
+        <div class="card-title">🛏️ 每日房號紀錄（自動儲存）</div>
+        <p style="font-size:14.5px; color:#475569; margin-bottom:10px;">
+          入住後可自行填寫房號，資料會保存在這台手機的瀏覽器中。
+        </p>
+
+        <div class="room-row">
+          <div class="room-meta">
+            <div class="room-hotel">DAY 1｜登別石水亭溫泉飯店</div>
+            <div class="room-sub">2027/1/9 (六)</div>
+          </div>
+          <input class="room-input" data-day="day1" type="text" placeholder="例：812" />
+        </div>
+
+        <div class="room-row">
+          <div class="room-meta">
+            <div class="room-hotel">DAY 2｜湯之川觀光溫泉飯店</div>
+            <div class="room-sub">2027/1/10 (日)</div>
+          </div>
+          <input class="room-input" data-day="day2" type="text" placeholder="例：506" />
+        </div>
+
+        <div class="room-row">
+          <div class="room-meta">
+            <div class="room-hotel">DAY 3｜洞爺觀光溫泉飯店</div>
+            <div class="room-sub">2027/1/11 (一)</div>
+          </div>
+          <input class="room-input" data-day="day3" type="text" placeholder="例：1024" />
+        </div>
+
+        <div class="room-row">
+          <div class="room-meta">
+            <div class="room-hotel">DAY 4｜札幌 SMILE 微笑飯店</div>
+            <div class="room-sub">2027/1/12 (二)</div>
+          </div>
+          <input class="room-input" data-day="day4" type="text" placeholder="例：715" />
+        </div>
+
+        <div class="room-actions">
+          <button class="room-btn room-btn-copy" type="button" onclick="copyRooms()">📋 複製房號清單</button>
+          <button class="room-btn room-btn-clear" type="button" onclick="clearRooms()">🗑️ 清除全部</button>
+        </div>
+        <div id="roomStatus" class="room-status"></div>
+      </div>
+    </section>
+  </div>
+
+  <nav class="bottom-nav" aria-label="主導覽">
+    <button class="nav-item active" onclick="switchTab('flight', this)">
+      <span class="nav-icon">✈️</span>
+      <span class="nav-text">航班集合</span>
+    </button>
+    <button class="nav-item" onclick="switchTab('baggage', this)">
+      <span class="nav-icon">🧳</span>
+      <span class="nav-text">行李打包</span>
+    </button>
+    <button class="nav-item" onclick="switchTab('itinerary', this)">
+      <span class="nav-icon">🗓️</span>
+      <span class="nav-text">每日行程</span>
+    </button>
+    <button class="nav-item" onclick="switchTab('notice', this)">
+      <span class="nav-icon">🌡️</span>
+      <span class="nav-text">注意事項</span>
+    </button>
+    <button class="nav-item" onclick="switchTab('currency', this)">
+      <span class="nav-icon">💴</span>
+      <span class="nav-text">匯率換算</span>
+    </button>
+    <button class="nav-item" onclick="switchTab('tax', this)">
+      <span class="nav-icon">🧾</span>
+      <span class="nav-text">退稅須知</span>
+    </button>
+    <button class="nav-item" onclick="switchTab('rooms', this)">
+      <span class="nav-icon">🛏️</span>
+      <span class="nav-text">房號紀錄</span>
+    </button>
+  </nav>
+
+  <script>
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-page').forEach((el) => el.classList.remove('active'));
+      document.querySelectorAll('.nav-item').forEach((el) => el.classList.remove('active'));
+      document.getElementById('tab-' + tabId).classList.add('active');
+      btn.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function getRate() {
+      const r = parseFloat(document.getElementById('rateInput').value);
+      return Number.isFinite(r) && r > 0 ? r : 0.215;
+    }
+
+    function stepRate(delta) {
+      const input = document.getElementById('rateInput');
+      const next = Math.max(0.01, +(getRate() + delta).toFixed(3));
+      input.value = next;
+      calcFromJpy();
+    }
+
+    function setJpy(val) {
+      document.getElementById('jpyInput').value = val;
+      calcFromJpy();
+    }
+
+    function calcFromJpy() {
+      const jpy = parseFloat(document.getElementById('jpyInput').value);
+      const twdEl = document.getElementById('twdInput');
+      if (!Number.isFinite(jpy)) {
+        twdEl.value = '';
+        return;
+      }
+      twdEl.value = Math.round(jpy * getRate());
+    }
+
+    function calcFromTwd() {
+      const twd = parseFloat(document.getElementById('twdInput').value);
+      const jpyEl = document.getElementById('jpyInput');
+      if (!Number.isFinite(twd)) {
+        jpyEl.value = '';
+        return;
+      }
+      jpyEl.value = Math.round(twd / getRate());
+    }
+
+    const ROOM_STORAGE_KEY = 'enpass_hokkaido_rooms_ci_0109';
+    const ROOM_LABELS = [
+      ['day1', 'DAY 1 (1/9) 登別石水亭溫泉飯店'],
+      ['day2', 'DAY 2 (1/10) 湯之川觀光溫泉飯店'],
+      ['day3', 'DAY 3 (1/11) 洞爺觀光溫泉飯店'],
+      ['day4', 'DAY 4 (1/12) 札幌 SMILE 微笑飯店'],
+    ];
+
+    function setRoomStatus(msg) {
+      const el = document.getElementById('roomStatus');
+      if (el) el.textContent = msg;
+    }
+
+    function loadRooms() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(ROOM_STORAGE_KEY) || '{}');
+        document.querySelectorAll('.room-input').forEach((input) => {
+          const key = input.dataset.day;
+          if (saved[key]) input.value = saved[key];
+          input.addEventListener('input', saveRooms);
+        });
+      } catch (_) {}
+    }
+
+    function saveRooms() {
+      const data = {};
+      document.querySelectorAll('.room-input').forEach((input) => {
+        data[input.dataset.day] = input.value.trim();
+      });
+      try {
+        localStorage.setItem(ROOM_STORAGE_KEY, JSON.stringify(data));
+        setRoomStatus('已自動儲存');
+      } catch (_) {
+        setRoomStatus('無法寫入本機儲存空間');
+      }
+    }
+
+    function copyRooms() {
+      const map = {};
+      document.querySelectorAll('.room-input').forEach((input) => {
+        map[input.dataset.day] = input.value.trim() || '未填寫';
+      });
+      const text = ROOM_LABELS.map(([key, label]) => `${label}：${map[key]}`).join('\n');
+      navigator.clipboard?.writeText(text).then(
+        () => setRoomStatus('已複製房號清單'),
+        () => setRoomStatus('複製失敗，請手動選取')
+      );
+    }
+
+    function clearRooms() {
+      document.querySelectorAll('.room-input').forEach((input) => (input.value = ''));
+      localStorage.removeItem(ROOM_STORAGE_KEY);
+      setRoomStatus('已清除全部房號');
+    }
+
+    loadRooms();
+
+    const canvas = document.getElementById('snowCanvas');
+    const ctx = canvas.getContext('2d');
+    let flakes = [];
+
+    function resizeSnow() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const count = Math.min(80, Math.floor((canvas.width * canvas.height) / 14000));
+      flakes = Array.from({ length: count }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: 1.5 + Math.random() * 3,
+        speedY: 0.6 + Math.random() * 1.4,
+        drift: (Math.random() - 0.5) * 0.7,
+        alpha: 0.4 + Math.random() * 0.5
+      }));
+    }
+
+    function drawSnow() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for (const f of flakes) {
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 255, 255, ${f.alpha})`;
+        ctx.fill();
+        f.y += f.speedY;
+        f.x += f.drift;
+        if (f.y > canvas.height) {
+          f.y = -6;
+          f.x = Math.random() * canvas.width;
+        }
+        if (f.x > canvas.width) f.x = 0;
+        if (f.x < 0) f.x = canvas.width;
+      }
+      requestAnimationFrame(drawSnow);
+    }
+
+    window.addEventListener('resize', resizeSnow);
+    resizeSnow();
+    drawSnow();
+  </script>
+</body>
+</html>
